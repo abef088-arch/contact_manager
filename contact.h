@@ -6,7 +6,9 @@ typedef enum {
 } Relation;
 
 typedef struct {
-    int day, month, year;
+    int day;
+    int month;
+    int year;
 } Date;
 
 typedef struct {
@@ -24,5 +26,7 @@ typedef struct {
     
 
 } contact; 
+
+void read_contact(); // file directory
 
 #endif
